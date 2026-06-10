@@ -21,9 +21,4 @@
 
 
 # ここより下に解答を記載する。
-#include <studio.h>
-
-int main()
-{
-  printf("ハローワールド! ! \n);
-         }
+print('ハローワールド！！')
